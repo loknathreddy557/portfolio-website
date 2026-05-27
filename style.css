@@ -1,0 +1,148 @@
+/* LIGHT THEME */
+
+:root{
+
+  --bg: white;
+  --text: black;
+  --card: #f1f1f1;
+}
+
+/* DARK THEME */
+
+.dark{
+
+  --bg: #111827;
+  --text: white;
+  --card: #1f2937;
+}
+
+/* RESET */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+/* BODY */
+
+body{
+
+  background:var(--bg);
+  color:var(--text);
+
+  font-family:Arial;
+
+  transition:0.3s;
+}
+
+/* NAVBAR USING FLEXBOX */
+
+.navbar{
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  padding:20px;
+
+  background:var(--card);
+}
+
+/* NAV LINKS */
+
+nav{
+
+  display:flex;
+
+  gap:20px;
+}
+
+nav a{
+
+  text-decoration:none;
+
+  color:var(--text);
+}
+
+/* HERO SECTION */
+
+.hero{
+
+  height:80vh;
+
+  display:flex;
+
+  flex-direction:column;
+
+  justify-content:center;
+
+  align-items:center;
+
+  text-align:center;
+
+  gap:20px;
+}
+
+/* BUTTON */
+
+.btn{
+
+  padding:10px 20px;
+
+  border:none;
+
+  background:blue;
+
+  color:white;
+
+  border-radius:10px;
+}
+
+/* PROJECT SECTION USING CSS GRID */
+
+.projects{
+
+  display:grid;
+
+  grid-template-columns:1fr;
+
+  gap:20px;
+
+  padding:20px;
+}
+
+/* CARD */
+
+.card{
+
+  background:var(--card);
+
+  padding:40px;
+
+  border-radius:10px;
+
+  text-align:center;
+}
+
+/* TABLET */
+
+@media(min-width:768px){
+
+  .projects{
+
+    grid-template-columns:1fr 1fr;
+  }
+}
+
+/* DESKTOP */
+
+@media(min-width:1024px){
+
+  .projects{
+
+    grid-template-columns:1fr 1fr 1fr;
+  }
+}
